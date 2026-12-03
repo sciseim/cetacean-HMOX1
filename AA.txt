@@ -1,0 +1,449 @@
+Protein	Position	Foreground	Background	Radical changes	Provean	Polyphen-2	Score
+ABCA1	124	N	D	charge	Tolerated	Benign	0.243
+ABCA1	144	F	L	polarity&volume	Tolerated	Probably damaging	0.760 
+ABCA1	1330	G	V	polarity	Tolerated	Probably damaging	0.705
+ABCA1	2044	D	N	charge	Damaging	Benign	0.002
+ABCG1	127	F	L	polarity&volume	Tolerated	Probably damaging	0.798
+ACSL4	143	A	T	polarity	Tolerated	Benign	0.000
+ACSL4	642	D	N	charge	Tolerated	Benign	0.000
+ADCYAP1R1	311	A	G	polarity	Tolerated	PROBABLY DAMAGING	0.998
+ADCYAP1R1	375	D	N	charge	Tolerated	PROBABLY DAMAGING	1.000
+ADD1	481	P	S	polarity	Damaging	Benign	0.002
+ADGRB2	543	M	T	polarity	Tolerated	Benign	0.328
+ADGRB2	1341	Q	R	charge	Damaging	Probably damaging	0.646
+ADNP2	805	D	N	charge	Tolerated	Benign	0.010
+ADRA1D	496	K	E	charge	Damaging	Benign	0.102
+AGTR1	175	I	T	polarity	Tolerated	Benign	0.081
+AGTR1	312	H	Y	charge	Tolerated	Benign	0.009
+AIRE	33	V	A	polarity&volume	Damaging	PROBABLY DAMAGING	0.999
+AIRE	217	A	S	polarity	Damaging	Benign	0.031
+AIRE	400	S	P	polarity	Tolerated	PROBABLY DAMAGING	0.997
+ALB	563	V	A	polarity&volume	Tolerated	Benign	0.050
+ALOX5	222	Q	R	charge	Tolerated	Probably damaging	0.899
+ALOX5	440	S	A	polarity	Tolerated	Benign	0.211
+AP4E1	496	F	L	polarity&volume	Tolerated	Benign	0.004
+AP4E1	658	S	N	polarity&volume	Damaging	Probably damaging	0.671
+APOA4	235	S	N	polarity&volume	Tolerated	PROBABLY DAMAGING	0.974
+APOB	693	Q	E	charge	Damaging	Probably damaging	0.707
+APOB	1040	K	E	charge	Damaging	Probably damaging	0.521
+APOB	1389	C	Y	polarity&volume	Damaging	PROBABLY DAMAGING	1.000
+APOB	1395	A	S	polarity	Damaging	Probably damaging	0.946
+APOB	1408	A	G	polarity	Damaging	Probably damaging	0.549
+APOB	2035	S	N	polarity&volume	Damaging	Benign	0.291
+APOB	2221	T	N	polarity&volume	Damaging	Benign	0.008
+APOB	2769	L	F	polarity&volume	Damaging	Benign	0.021
+APOB	3045	A	E	charge	Damaging	Benign	0.169
+APOB	3405	L	F	polarity&volume	Damaging	Benign	0.328
+APOB	3465	S	N	polarity&volume	Damaging	Probably damaging	0.537
+APOB	3533	L	Q	polarity	Damaging	Benign	0.113
+APOB	4039	V	F	polarity&volume	Damaging	Benign	0.002
+APOB	4149	K	Q	charge	Damaging	Benign	0.009
+APOH	321	Q	E	charge	Tolerated	Probably damaging	0.687
+ARID4B	476	S	L	polarity	Damaging	Benign	0.000
+ARNT	594	S	P	polarity	Tolerated	Benign	0.349
+ARVCF	153	H	P	charge	Damaging	PROBABLY DAMAGING	0.998
+ARVCF	598	R	G	charge	Tolerated	Benign	0.002
+ARVCF	909	C	R	charge	Damaging	Benign	0.002
+ATP13A3	157	V	D	charge	Tolerated	Benign	0.001
+ATP2A2	888	T	A	polarity	Tolerated	Benign	0.001
+ATP7A	1294	N	K	charge	Damaging	Probably damaging	0.921
+ATP7A	1406	L	F	polarity&volume	Tolerated	Benign	0.000
+AVPR1A	102	L	F	polarity&volume	Tolerated	Benign	0.011
+AVPR1A	397	R	S	charge	Damaging	Probably damaging	0.937
+BMP2	20	V	G	polarity	Damaging	Benign	0.004
+BMP2	72	G	D	charge	Tolerated	Benign	0.000
+BMP6	389	A	T	polarity	Tolerated	Benign	0.041
+BMP7	180	H	Y	charge	Tolerated	Benign	0.012
+BMPR1B	23	L	P	polarity&volume	Damaging	Probably damaging	0.851
+CALD1	90	A	G	polarity	Damaging	Benign	0.023
+CAPN1	146	V	A	polarity&volume	Damaging	Benign	0.006
+CAV1	162	S	A	polarity	Tolerated	Probably damaging	0.699
+CCN1	142	S	N	polarity&volume	Tolerated	Benign	0.001
+CLCN1	253	L	F	polarity&volume	Tolerated	PROBABLY DAMAGING	0.977
+CLU	377	H	Q	charge	Tolerated	PROBABLY DAMAGING	0.998
+CNR2	166	S	Y	polarity&volume	Damaging	Probably damaging	0.941
+COL11A2	258	S	P	polarity	Tolerated	Probably damaging	0.516
+COL11A2	1218	P	S	polarity	Tolerated	Benign	0.000
+COL11A2	1442	P	Q	polarity	Tolerated	Benign	0.000
+COL1A2	209	I	T	polarity	Tolerated	Probably damaging	0.679
+COL1A2	281	S	P	polarity	Tolerated	Benign	0.000
+COL1A2	540	S	Q	polarity&volume	Tolerated	Benign	0.000
+COL1A2	1321	I	T	polarity	Damaging	Benign	0.002
+COL3A1	571	S	P	polarity	Tolerated	Benign	0.001
+COL3A1	686	T	P	polarity	Tolerated	Benign	0.000
+COL3A1	703	S	P	polarity	Tolerated	Benign	0.000
+COL4A2	823	Q	P	polarity	Tolerated	Benign	0.027
+COL4A2	1078	V	A	polarity&volume	Tolerated	Probably damaging	0.667
+COL4A2	1087	I	T	polarity	Tolerated	Benign	0.274 
+COL4A2	1109	G	R	charge	Tolerated	Benign	0.192
+COL4A2	1343	L	P	polarity&volume	Tolerated	PROBABLY DAMAGING	1.000
+COL4A2	1424	R	P	charge	Tolerated	PROBABLY DAMAGING	0.997
+COL4A5	79	S	D	charge	Tolerated	Benign	0.235
+COL4A5	175	F	Y	polarity	Tolerated	Benign	0.000
+COL4A5	495	E	Q	charge	Tolerated	Benign	0.000
+COL5A2	134	S	A	polarity	Tolerated	Benign	0.002
+COL5A2	409	L	P	polarity&volume	Tolerated	Benign	0.000
+COL5A2	1419	F	L	polarity&volume	Tolerated	Benign	0.001
+COL9A2	336	V	A	polarity&volume	Tolerated	Benign	0.132
+COL9A2	365	S	P	polarity	Tolerated	Benign	0.022
+CPS1	2	M	T	polarity	Damaging	Benign	0.076 
+CPS1	1102	S	A	polarity	Tolerated	Benign	0.000
+CPS1	1228	W	R	charge	Tolerated	PROBABLY DAMAGING	0.999
+CTSS	22	S	P	polarity	Tolerated	Benign	0.071
+CX3CR1	75	F	L	polarity&volume	Damaging	Benign	0.018
+CYBB	4	L	W	polarity&volume	Damaging	Benign	0.001
+CYP27B1	226	R	G	charge	Tolerated	Benign	0.079
+DARS2	488	F	L	polarity&volume	Tolerated	Benign	0.019
+DCPS	226	D	G	charge	Tolerated	Benign	0.111
+DGCR8	219	L	F	polarity&volume	Tolerated	Benign	0.000
+DGCR8	236	K	N	charge	Tolerated	Benign	0.000
+DLL4	22	E	Q	charge	Tolerated	Benign	0.001
+DMP1	115	A	G	polarity	Damaging	PROBABLY DAMAGING	0.999
+DMP1	369	N	D	charge	Damaging	PROBABLY DAMAGING	1.000
+DOCK6	762	V	A	polarity&volume	Tolerated	Benign	0.009
+DOCK6	803	V	G	polarity	Tolerated	Benign	0.215
+DOCK6	1800	Q	E	charge	Tolerated	Benign	0.001
+DOCK6	1959	Q	E	charge	Tolerated	Benign	0.445
+DUSP27	198	N	D	charge	Tolerated	Benign	0.106
+DUSP27	728	V	A	polarity&volume	Damaging	PROBABLY DAMAGING	1.000
+DUSP27	736	T	A	polarity	Damaging	PROBABLY DAMAGING	1.000
+ECE1	249	S	N	polarity&volume	Tolerated	Benign	0.019
+ECE1	521	S	N	polarity&volume	Tolerated	Benign	0.007
+ECE1	689	Y	N	polarity&volume	Tolerated	Benign	0.211
+EDN2	88	Q	R	charge	Tolerated	Probably damaging	0.740
+EDNRA	11	G	W	polarity	Damaging	Benign	0.000
+EGFR	103	K	N	charge	Tolerated	Probably damaging	0.747
+EGFR	234	S	N	polarity&volume	Tolerated	Benign	0.008
+EGFR	543	K	E	charge	Tolerated	Benign	0.002
+EGFR	585	N	Y	polarity&volume	Damaging	Benign	0.269
+EGFR	600	T	M	polarity	Tolerated	Benign	0.275
+EGFR	623	S	N	polarity&volume	Damaging	PROBABLY DAMAGING	0.999
+EGFR	712	L	F	polarity&volume	Tolerated	Benign	0.002
+EGLN3	140	S	N	polarity&volume	Tolerated	Probably damaging	0.484
+EIF2AK4	937	C	S	polarity&volume	Tolerated	Benign	0.021
+EIF2AK4	988	E	K	charge	Tolerated	Probably damaging	0.813
+EIF2AK4	1068	G	C	polarity&volume	Tolerated	PROBABLY DAMAGING	0.967
+EIF2AK4	1289	Q	K	charge	Tolerated	PROBABLY DAMAGING	1.000
+EMILIN1	176	Q	E	charge	Tolerated	Benign	0.061
+EMILIN1	263	T	N	polarity&volume	Tolerated	Benign	0.001
+EMILIN1	389	V	G	polarity	Tolerated	PROBABLY DAMAGING	1.000
+EMILIN1	421	L	S	polarity	Damaging	Benign	0.044
+EMILIN1	429	R	P	charge	Tolerated	Benign	0.000
+EMILIN1	446	Q	L	polarity	Damaging	Benign	0.011
+EMILIN1	490	G	D	charge	Tolerated	Benign	0.001
+ENO2	266	N	D	charge	Tolerated	Benign	0.002
+EPAS1	79	P	S	polarity	Tolerated	Benign	0.138
+EPAS1	563	S	C	polarity&volume	Damaging	Benign	0.001
+EPAS1	785	L	P	polarity&volume	Damaging	Probably damaging	0.565
+EPAS1	823	T	A	polarity	Damaging	Benign	0.010
+EPHA6	407	P	S	polarity	Tolerated	Probably damaging	0.787
+EPHA6	439	N	D	charge	Tolerated	Benign	0.002
+EPHA6	500	A	V	polarity&volume	Tolerated	PROBABLY DAMAGING	0.999
+EPHX2	395	V	A	polarity&volume	Damaging	Probably damaging	0.954
+ESR2	119	G	V	polarity	Tolerated	Benign	0.003
+F11	83	A	T	polarity	Damaging	PROBABLY DAMAGING	1.000
+F11	125	H	Y	charge	Damaging	PROBABLY DAMAGING	1.000
+F11	192	P	S	polarity	Tolerated	Benign	0.174
+F13A1	422	N	H	charge	Tolerated	PROBABLY DAMAGING	0.999
+F2RL2	133	A	T	polarity	Tolerated	Benign	0.007
+F8	77	H	L	charge	Damaging	PROBABLY DAMAGING	1.000
+FGB	126	N	S	polarity&volume	Tolerated	Benign	0.000
+FGB	341	F	L	polarity&volume	Tolerated	PROBABLY DAMAGING	0.997
+FGFR2	39	S	P	polarity	Tolerated	Benign	0.009
+FGFR2	268	A	T	polarity	Tolerated	Benign	0.000
+FGG	98	G	E	charge	Tolerated	Benign	0.008
+FGG	100	A	S	polarity	Tolerated	Benign	0.000
+FLT1	215	E	L	charge	Tolerated	Probably damaging	0.840
+FLT1	523	A	V	polarity&volume	Tolerated	Probably damaging	0.947
+FLT1	914	H	Y	charge	Tolerated	Probably damaging	0.926
+FLT1	1278	T	K	charge	Tolerated	Benign	0.361
+FLT1	1332	P	L	polarity&volume	Tolerated	PROBABLY DAMAGING	0.976
+FLT3	987	R	Q	charge	Damaging	Benign	0.004
+FLT4	586	Q	E	charge	Tolerated	Benign	0.419
+FLT4	1250	F	S	polarity	Tolerated	PROBABLY DAMAGING	0.988
+FLT4	1316	P	Q	polarity	Tolerated	Probably damaging	0.716
+FN1	247	R	S	charge	Damaging	Benign	0.022
+FN1	1072	S	N	polarity&volume	Tolerated	Benign	0.056
+FN1	2179	P	H	charge	Tolerated	Probably damaging	0.933
+FN1	2277	Q	E	charge	Tolerated	PROBABLY DAMAGING	0.995
+FSTL1	188	G	E	charge	Damaging	Probably damaging	0.717
+FSTL1	288	E	Q	charge	Damaging	Benign	0.001
+GAD2	148	G	E	charge	Damaging	PROBABLY DAMAGING	0.992
+GCLM	274	F	S	polarity	Damaging	Benign	0.000
+GDF2	204	N	T	polarity&volume	Damaging	Benign	0.154
+GNB1L	311	T	A	polarity	Tolerated	PROBABLY DAMAGING	1.000
+GP6	83	V	A	polarity&volume	Damaging	Probably damaging	0.934
+GYG1	177	A	T	polarity	Tolerated	Benign	0.000
+HABP2	39	L	P	polarity&volume	Damaging	Probably damaging	0.910
+HIF1A	707	S	N	polarity&volume	Damaging	Benign	0.015
+HMOX1	27	L	Q	polarity	Tolerated	BENING	0.412
+HMOX1	32	Q	E	charge	Tolerated	BENING	0.115
+HMOX1	87	G	A	volume	Tolerated	Probably damaging	0.543
+HMOX1	99	S	P	polarity	Tolerated	BENING	0.114
+HMOX1	268	M	L	non_radical	Tolerated	Probably damaging	0.689
+HMOX1	287	T	A	polarity	Damaging	Probably damaging	0.954
+HRH1	422	V	A	polarity&volume	Tolerated	Probably damaging	0.844
+HTR2B	260	M	T	polarity	Tolerated	Benign	0.271
+IL17RD	33	T	A	polarity	Tolerated	Benign	0.000
+IL17RD	278	M	T	polarity	Damaging	Probably damaging	0.842
+IL17RD	293	Q	P	polarity	Damaging	PROBABLY DAMAGING	1.000
+IL27	38	R	L	charge	Damaging	PROBABLY DAMAGING	0.999
+ITGA2	143	F	Y	polarity	Tolerated	PROBABLY DAMAGING	0.981
+ITGA2B	875	S	P	polarity	Tolerated	Benign	0.063
+JAG2	390	T	A	polarity	Tolerated	Probably damaging	0.701
+JAK2	89	N	S	polarity&volume	Tolerated	Benign	0.000
+JAK2	548	H	N	charge	Tolerated	Benign	0.045
+JAK2	676	T	A	polarity	Tolerated	Benign	0.006
+JAK2	768	N	D	charge	Tolerated	Benign	0.148
+JAK2	1004	G	D	charge	Tolerated	PROBABLY DAMAGING	1.000
+KDM2B	1001	P	L	polarity&volume	Damaging	PROBABLY DAMAGING	1.000
+KDR	37	K	Q	charge	Tolerated	Benign	0.001
+KLHL22	45	N	D	charge	Tolerated	Probably damaging	0.905
+LCAT	196	R	G	charge	Tolerated	Benign	0.003
+LCAT	272	A	T	polarity	Tolerated	Benign	0.001
+LDLR	457	N	D	charge	Tolerated	Benign	0.071
+LIPC	198	L	P	polarity&volume	Damaging	PROBABLY DAMAGING	1.000
+LIPC	201	K	E	charge	Damaging	PROBABLY DAMAGING	0.999
+LIPC	356	L	F	polarity&volume	Tolerated	Benign	0.127
+LIPG	418	R	G	charge	Tolerated	Benign	0.372
+LPL	246	A	G	polarity	Tolerated	Benign	0.087
+LTA	61	F	L	polarity&volume	Tolerated	Benign	0.005
+MBD5	126	P	T	polarity	Tolerated	Benign	0.001
+MERTK	381	R	G	charge	Tolerated	PROBABLY DAMAGING	0.994
+MERTK	901	L	S	polarity	Damaging	Benign	0.032
+MFAP5	68	P	S	polarity	Damaging	PROBABLY DAMAGING	1.000
+MMP13	413	H	D	charge	Damaging	PROBABLY DAMAGING	0.996
+MMP13	435	F	Y	polarity	Tolerated	Benign	0.003
+MPL	186	L	Q	polarity	Damaging	Benign	0.020
+MPL	227	T	P	polarity	Damaging	Probably damaging	0.682
+MSR1	107	A	E	charge	Tolerated	Benign	0.016
+MTOR	10	A	T	polarity	Damaging	Benign	0.000
+MTOR	15	A	T	polarity	Damaging	Benign	0.000
+MYLK	205	S	A	polarity	Tolerated	Benign	0.002
+MYLK	355	A	E	charge	Damaging	PROBABLY DAMAGING	0.966
+MYLK	409	G	R	charge	Damaging	Probably damaging	0.770
+MYLK	495	R	Q	charge	Tolerated	Benign	0.002
+MYLK	828	G	C	polarity&volume	Tolerated	Benign	0.000
+MYLK	868	G	D	charge	Damaging	Benign	0.010
+MYLK	874	T	K	charge	Damaging	Probably damaging	0.836
+MYLK	1717	T	P	polarity	Damaging	Probably damaging	0.863
+MYLK3	41	N	H	charge	Damaging	Benign	0.005
+MYLK3	625	Q	H	charge	Tolerated	Benign	0.271
+MYLK3	630	Q	H	charge	Tolerated	Benign	0.025
+MYLK3	817	P	T	polarity	Damaging	Probably damaging	0.954
+NCF1	282	Q	K	charge	Tolerated	Benign	0.117
+NCF1	293	R	Q	charge	Damaging	Benign	0.000
+NECTIN2	515	S	A	polarity	Damaging	Benign	0.010
+NGF	13	W	L	polarity&volume	Damaging	Benign	0.007
+NGF	69	K	N	charge	Tolerated	Benign	0.000
+NGF	147	A	T	polarity	Damaging	Benign	0.019
+NHS	1211	E	G	charge	Damaging	Benign	0.015
+NHS	1487	T	P	polarity	Tolerated	Benign	0.001
+NHS	1596	P	S	polarity	Damaging	Benign	0.006
+NID2	78	V	G	polarity	Damaging	Probably damaging	0.883
+NID2	552	A	V	polarity&volume	Tolerated	Probably damaging	0.592
+NID2	561	D	N	charge	Damaging	PROBABLY DAMAGING	1.000
+NOS2	327	F	L	polarity&volume	Tolerated	PROBABLY DAMAGING	1.000
+NOS2	429	H	Q	charge	Tolerated	Benign	0.002
+NOS2	706	L	P	polarity&volume	Tolerated	PROBABLY DAMAGING	0.989
+NOS3	295	T	A	Polarity	Damaging	Possibly damaging	0.913
+NOS3	324	S	A	Polarity	Tolerated	Benign	0.001
+NOS3	765	L	S	Polarity	Damaging	Possibly damaging	0.968
+NOS3	814	M	L	Not radical	Damaging	Possibly damaging	0.959
+NOTCH3	722	L	P	polarity&volume	Damaging	Probably damaging	0.904
+NOTCH3	805	S	P	polarity	Tolerated	Benign	0.001
+NOTCH3	952	L	P	polarity&volume	Tolerated	Benign	0.006
+NOX4	106	T	I	polarity	Tolerated	Probably damaging	0.737
+NOX4	198	L	F	polarity&volume	Tolerated	Benign	0.011
+NPC1	336	Q	R	charge	Tolerated	Benign	0.021
+NPC1	682	F	L	polarity&volume	Tolerated	Benign	0.050
+NPC1	895	G	E	charge	Tolerated	Benign	0.002
+NPR1	191	R	G	charge	Tolerated	Benign	0.028
+NPR1	206	Q	R	charge	Tolerated	Probably damaging	0.649
+NPR3	165	R	Q	charge	Tolerated	Benign	0.000
+NPY1R	343	Q	R	charge	Tolerated	PROBABLY DAMAGING	0.986
+NPY5R	327	R	S	charge	Damaging	Probably damaging	0.624
+NPY5R	396	S	N	polarity&volume	Tolerated	Benign	0.136
+NR1H4	6	P	Q	polarity	Damaging	Benign	0.001
+NR3C2	31	S	L	polarity	Damaging	Benign	0.033
+NR3C2	135	P	Q	polarity	Damaging	Benign	0.017
+NR3C2	136	H	N	charge	Damaging	Probably damaging	0.947
+NTF4	36	V	A	polarity&volume	Tolerated	Benign	0.000
+OGN	51	S	Y	polarity&volume	Tolerated	Benign	0.011
+OPLAH	308	H	Q	charge	Tolerated	Benign	0.001
+OPLAH	408	R	C	charge	Tolerated	Benign	0.000
+OPLAH	611	G	A	polarity	Tolerated	Benign	0.000
+OPLAH	664	R	Q	charge	Tolerated	Benign	0.001
+OPLAH	889	A	G	polarity	Tolerated	Benign	0.006
+P4HA1	18	D	H	charge	Tolerated	Benign	0.000
+P4HA1	65	Q	R	charge	Tolerated	Benign	0.006
+PARP1	615	T	M	polarity	Tolerated	Benign	0.039
+PARP1	753	S	N	polarity&volume	Tolerated	Benign	0.065
+PARP1	802	M	K	charge	Tolerated	PROBABLY DAMAGING	0.999
+PCSK5	822	H	Y	charge	Damaging	PROBABLY DAMAGING	1.000
+PDE3A	500	A	S	polarity	Damaging	Probably damaging	0.900
+PDE3A	807	C	Y	polarity&volume	Tolerated	PROBABLY DAMAGING	0.999
+PDE3A	838	F	Y	polarity	Damaging	PROBABLY DAMAGING	1.000
+PDE3A	1056	K	E	charge	Damaging	Probably damaging	0.716
+PDE4A	471	S	A	polarity	Damaging	PROBABLY DAMAGING	0.990
+PDE5A	195	A	S	polarity	Tolerated	Benign	0.208
+PDE6B	491	Q	E	charge	Tolerated	Benign	0.009
+PDE6B	687	Q	K	charge	Tolerated	Benign	0.207
+PDGFRB	459	L	R	charge	Tolerated	Benign	0.300
+PDGFRB	678	F	Y	polarity	Tolerated	Probably damaging	0.955
+PDGFRB	1048	A	T	polarity	Tolerated	Benign	0.214
+PGF	32	A	G	polarity	Tolerated	Probably damaging	0.945
+PI4KA	1296	C	Y	polarity&volume	Damaging	Probably damaging	0.694
+PIGM	151	S	A	polarity	Tolerated	Probably damaging	0.453
+PIK3CB	435	D	H	charge	Tolerated	Benign	0.002
+PKD1	1732	V	A	polarity&volume	Damaging	PROBABLY DAMAGING	0.973
+PKD1	1961	V	A	polarity&volume	Damaging	Benign	0.248
+PKD1	3510	N	T	polarity&volume	Damaging	Probably damaging	0.933
+PKD2	305	D	N	charge	Tolerated	Benign	0.112
+PLAU	297	V	T	polarity	Damaging	Benign	0.225
+PLOD1	324	S	N	polarity&volume	Tolerated	Benign	0.032
+PLOD1	328	Q	H	charge	Tolerated	PROBABLY DAMAGING	0.998
+PLOD1	394	Q	R	charge	Tolerated	Probably damaging	0.867
+PLTP	95	G	A	polarity	Damaging	Benign	0.016
+PLTP	293	A	D	charge	Damaging	Probably damaging	0.855
+PLTP	383	V	A	polarity&volume	Tolerated	Benign	0.074
+PLXNA4	1061	R	W	charge	Tolerated	PROBABLY DAMAGING	0.990
+PLXNB3	1403	L	H	charge	Tolerated	Probably damaging	0.633
+PPARA	197	N	D	charge	Tolerated	Benign	0.000
+PPP1R3A	85	F	L	polarity&volume	Damaging	Probably damaging	0.675
+PPP1R3A	357	Q	E	charge	Tolerated	Benign	0.110
+PPP1R3A	1096	T	I	polarity	Damaging	Probably damaging	0.877
+PRKCH	315	S	N	polarity&volume	Tolerated	Benign	0.000
+PRKCH	321	N	K	charge	Tolerated	Benign	0.047
+PROCR	125	L	S	polarity	Damaging	Probably damaging	0.698
+PTGIR	21	A	T	polarity	Tolerated	Benign	0.080
+PTGIR	332	G	D	charge	Damaging	PROBABLY DAMAGING	0.982
+PTGIR	348	H	P	charge	Damaging	PROBABLY DAMAGING	0.999
+PTGS2	137	V	A	polarity&volume	Tolerated	Benign	0.000
+PTGS2	304	H	Q	charge	Tolerated	Benign	0.001
+PTGS2	440	H	Q	charge	Tolerated	Benign	0.000
+PTK2	730	H	Y	charge	Damaging	Probably damaging	0.731
+PTPRJ	1087	H	Q	charge	Tolerated	PROBABLY DAMAGING	0.999 
+RGS5	57	K	E	charge	Damaging	PROBABLY DAMAGING	0.996
+RGS5	174	G	E	charge	Tolerated	Benign	0.123
+RUNX1	263	P	S	polarity	Tolerated	Benign	0.000
+SELL	228	F	S	polarity	Damaging	Probably damaging	0.942
+SELP	594	A	V	polarity&volume	Tolerated	Probably damaging	0.856
+SERPINC1	325	T	A	polarity	Tolerated	Benign	0.000
+SERPIND1	135	L	F	polarity&volume	Tolerated	Probably damaging	0.783
+SERPIND1	277	V	A	polarity&volume	Tolerated	Benign	0.021
+SERPINE1	331	R	S	charge	Tolerated	Benign	0.001
+SERPINF1	187	R	Q	charge	Tolerated	Benign	0.362
+SERPINF2	320	G	D	charge	Damaging	Benign	0.164
+SFTPB	311	K	N	charge	Damaging	PROBABLY DAMAGING	1.000
+SIRT1	543	G	R	charge	Damaging	Probably damaging	0.615
+SLC12A3	243	Q	R	charge	Tolerated	Probably damaging	0.632
+SLC12A3	326	A	V	polarity&volume	Tolerated	Benign	0.000
+SLC13A5	66	F	L	polarity&volume	Damaging	Benign	0.323
+SLC34A1	9	E	G	charge	Damaging	Benign	0.001
+SLC34A1	149	A	G	polarity	Tolerated	PROBABLY DAMAGING	0.972
+SLC34A1	447	A	S	polarity	Tolerated	Probably damaging	0.840
+SLC6A4	192	A	T	polarity	Damaging	Benign	0.004
+SLCO2A1	429	N	Y	polarity&volume	Tolerated	Benign	0.015
+SMARCA4	1516	S	N	polarity&volume	Damaging	Benign	0.003
+SMARCAL1	640	T	A	polarity	Tolerated	Benign	0.002
+SOAT1	245	V	A	polarity&volume	Tolerated	Benign	0.041
+SOAT1	373	A	G	polarity	Tolerated	Benign	0.322
+SOAT1	490	A	V	polarity&volume	Tolerated	Benign	0.009
+SPTA1	1301	Q	L	polarity	Damaging	PROBABLY DAMAGING	1.000
+SPTA1	1413	V	A	polarity&volume	Damaging	Probably damaging	0.798
+SPTA1	1635	H	Q	charge	Tolerated	Benign	0.028
+SPTA1	2175	Q	E	charge	Damaging	PROBABLY DAMAGING	0.957
+ST14	576	D	N	charge	Tolerated	Benign	0.325
+STC1	32	A	S	polarity	Tolerated	Benign	0.000
+TBX4	20	V	A	polarity&volume	Tolerated	Benign	0.238
+TBX4	399	T	P	polarity	Damaging	Benign	0.000
+TBX4	468	S	N	polarity&volume	Damaging	Benign	0.002
+TBXA2R	12	L	F	polarity&volume	Damaging	PROBABLY DAMAGING	0.996
+TEK	584	L	Q	polarity	Tolerated	Benign	0.000
+TFRC	472	A	S	polarity	Tolerated	Benign	0.003
+TFRC	498	S	A	polarity	Tolerated	Benign	0.088
+TFRC	596	L	Q	polarity	Tolerated	Benign	0.004
+TGFBR2	462	S	N	polarity&volume	Tolerated	Benign	0.130
+THBS1	559	D	G	charge	Tolerated	PROBABLY DAMAGING	0.999
+THBS1	639	T	A	polarity	Tolerated	Benign	0.061
+TIE1	685	E	G	charge	Tolerated	PROBABLY DAMAGING	1.000
+TJP1	411	A	S	polarity	Damaging	Benign	0.001
+TJP1	1467	S	N	polarity&volume	Damaging	Benign	0.016
+TJP1	1554	T	P	polarity	Damaging	PROBABLY DAMAGING	0.986
+TLR2	142	R	T	charge	Damaging	Benign	0.161
+TLR2	390	K	Q	charge	Damaging	Benign	0.040
+TLR3	226	F	L	polarity&volume	Tolerated	PROBABLY DAMAGING	1.000
+TLR3	238	I	T	polarity	Tolerated	Benign	0.008
+TMEM132C	595	R	Q	charge	Tolerated	PROBABLY DAMAGING	0.968
+TNF	20	T	K	charge	Tolerated	Benign	0.030
+TNFRSF21	436	L	F	polarity&volume	Damaging	Probably damaging	0.858
+TNFRSF21	520	T	P	polarity	Damaging	Benign	0.001
+TRPC4	92	C	F	polarity	Tolerated	PROBABLY DAMAGING	0.999
+TRPV1	471	G	D	charge	Tolerated	Benign	0.010
+VCAN	232	L	F	polarity&volume	Tolerated	Benign	0.025
+VEGFC	172	R	Q	charge	Tolerated	Probably damaging	0.966
+VEGFC	174	T	M	polarity	Tolerated	Benign	0.001
+VEGFC	184	A	T	polarity	Tolerated	Probably damaging	0.674
+VEGFC	300	W	R	charge	Damaging	PROBABLY DAMAGING	0.978
+VEGFC	329	A	G	polarity	Tolerated	Benign	0.004
+VIM	34	A	S	polarity	Tolerated	Benign	0.059
+VIM	179	S	A	polarity	Tolerated	Benign	0.010
+VIPR1	321	H	Q	charge	Damaging	PROBABLY DAMAGING	1.000
+VWF	817	Q	H	charge	Tolerated	Probably damaging	0.797
+VWF	2393	K	E	charge	Tolerated	Benign	0.125
+VWF	2402	A	T	polarity	Tolerated	Benign	0.058
+WIZ	1300	L	P	polarity&volume	Damaging	Probably damaging	0.828
+XDH	306	N	S	polarity&volume	Tolerated	Benign	0.080
+XDH	332	Q	E	charge	Tolerated	PROBABLY DAMAGING	1.000
+ZSCAN25	35	G	D	charge	Tolerated	Benign	0.001
+ZSCAN25	219	V	A	polarity&volume	Damaging	Benign	0.001
+ZSCAN25	255	L	F	polarity&volume	Tolerated	Benign	0.000
+ZSCAN25	404	A	V	polarity&volume	Tolerated	Benign	0.001
+ACVRL1	15	T	M	polarity	Tolerated	Benign	0.000
+AGT	95	V	A	polarity&volume	Tolerated	Benign	0.348
+AGT	221	I	Y	polarity	Damaging	Benign	0.235
+AGT	227	S	P	polarity	Damaging	Probably damaging	0.473
+AGT	253	E	K	charge	Damaging	Probably damaging	0.741
+EDNRB	245	T	M	polarity	Tolerated	Benign	0.001
+EDNRB	352	R	Q	charge	Tolerated	Benign	0.026
+ENG	38	Q	E	charge	Tolerated	Benign	0.002
+ENG	57	S	A	polarity	Tolerated	Benign	0.001
+ENG	145	E	Q	charge	Tolerated	Benign	0.001
+ENG	437	Q	R	charge	Damaging	PROBABLY DAMAGINGP	1.000
+ENG	555	L	P	polarity&volume	Damaging	Benign	0.058
+FLNA	426	R	Q	charge	Tolerated	Benign	0.000
+FLNA	1005	V	A	polarity&volume	Damaging	Benign	0.248
+HGF	316	I	T	polarity	Damaging	PROBABLY DAMAGING	0.999
+IL1B	209	W	K	charge	Tolerated	Benign	0.241
+LRPAP1	112	A	I	polarity&volume		Benign	0.138
+LRPAP1	251	G	E	charge		PROBABLY DAMAGING	1.000
+MMP8	309	H	Q	charge	Tolerated	Benign	0.000
+MMP8	416	S	A	polarity	Tolerated	Benign	0.001
+MMP9	370	Q	R	charge	Tolerated	Probably damaging	0.951
+MMP9	428	K	G	charge	Tolerated	Benign	0.009
+MMP9	476	P	H	charge	Tolerated	Benign	0.000
+MMP9	507	R	V	charge	Tolerated	Probably damaging	0.850
+OLR1	235	F	S	polarity	Tolerated	PROBABLY DAMAGING	0.996
+PECAM1	66	S	H	charge	Tolerated	Benign	0.138
+PECAM1	493	Q	R	charge	Tolerated	Benign	0.188
+PIK3CG	9	H	P	charge	Damaging	Benign	0.000
+PIK3CG	141	L	H	charge	Damaging	Benign	0.000
+PLG	600	K	T	charge	Tolerated	Probably damaging	0.777
+PLG	659	P	L	polarity&volume	Tolerated	PROBABLY DAMAGING	0.987
+PLG	809	K	N	charge	Tolerated	Benign	0.098
+PTGS1	106	Y	F	polarity	Damaging	Benign	0.008
+PTGS1	400	N	E	charge	Tolerated	Benign	0.001
+PTGS1	546	S	P	polarity	Damaging	Probably damaging	0.645
+SERPINA5	190	G	N	polarity&volume	Damaging	Benign	0.007
+SOD1	76	E	K	charge	Tolerated	Benign	0.000
+SPP1	246	F	Y	polarity	Tolerated	Benign	0.001
+SPP1	289	L	P	polarity&volume	Tolerated	Benign	0.028
+TGFB1	122	G	D	charge	Tolerated	Benign	0.000
+THBD	170	N	H	charge	Tolerated	Benign	0.000
+THBD	216	M	A	polarity&volume	Damaging	Benign	0.041
+THBD	229	A	G	polarity	Tolerated	Benign	0.002
+THBD	249	G	N	polarity&volume	Damaging	Benign	0.016
+THBD	495	L	P	polarity&volume	Tolerated	Benign	0.006
+VTN	56	V	A	polarity&volume	Damaging	Probably damaging	0.720
+VTN	155	Q	L	polarity	Damaging	PROBABLY DAMAGING	1.000							
