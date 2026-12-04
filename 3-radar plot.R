@@ -97,3 +97,4 @@ combined_plot <- wrap_plots(plot_list, ncol = 5, nrow = 2) +
 
 ggsave("Figure S1.pdf",
        combined_plot, width = 16, height = 10, dpi = 1200)
+ggsave("Figure S1.tiff", combined_plot, , dpi = 1200, compression = "lzw")
